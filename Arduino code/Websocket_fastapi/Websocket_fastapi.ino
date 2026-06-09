@@ -4,9 +4,9 @@
 #include <WebSocketsClient.h>
 #include <ArduinoJson.h>
 
-const char* ssid = "Digicom-Hermes 5GHZ";
+const char* ssid = "Digicom-Hermes 2.4GHZ";
 const char* password = "hermesparidi";
-const char* serverIP = "192.168.1.42";  // your PC's IP
+const char* serverIP = "192.168.1.44";  // your PC's IP
 const int serverPort = 8000;
 
 #define IR_SEND_PIN 4
